@@ -1,3 +1,3 @@
-[Início](Home)
-[Apresentação](Apresentação)
-[Calendarização](Calendarização)
+* [Início](Home)
+* [Apresentação](Apresentação)
+* [Calendarização](Calendarização)
