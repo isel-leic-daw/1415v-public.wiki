@@ -2,4 +2,4 @@
 * [Apresentação](Apresentação)
 * [Calendarização](Calendarização)
 * Aulas práticas
- * [Aula prática 01](/Enunciado-da-aula-prática-01)
+ * [Aula prática 01](Enunciado-da-aula-prática-01)
