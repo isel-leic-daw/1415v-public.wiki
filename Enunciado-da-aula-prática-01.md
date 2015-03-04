@@ -64,6 +64,6 @@ Os labirintos são compostos por salas com uma a quatro portas para outras salas
 }
 ```
 
-As salas (room##) são organizadas no labirinto de acordo com a seguinte imagem:
+As salas (room##) são organizadas no labirinto de acordo com a seguinte imagem. O _array_ `doors` indica as ligações abertas (`0`) para outras salas pela ordem `[Norte, Oeste, Sul, Este]`.
 
 ![](https://cloud.githubusercontent.com/assets/174127/6481004/5daff0f8-c251-11e4-99db-285c3ec651f4.png)
